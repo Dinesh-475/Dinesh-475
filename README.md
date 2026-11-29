@@ -36,24 +36,6 @@ My work centers on **AI agents**, **LLM-powered tools**, and **applied automatio
 
 ---
 
-## 🚀 Featured Projects
-
-### 🧾 AI Resume & Certificate Verifier
-AI that understands and validates documents — detects anomalies and suggests data-driven improvements.  
-**Tech:** Python • OpenAI API • LangChain
-
----
-
-### - ChatGen — Conversational Agent
-An LLM-based agent with memory and reasoning for context-aware conversations.  
-**Tech:** Python • LangChain • GPT Models
-
----
-
-### -Project Horizon *(in progress)*
-Exploring multi-agent reasoning and adaptive decision-making for collaborative AI systems.
-
----
 
 ## 🌐 Connect
 
