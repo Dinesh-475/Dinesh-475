@@ -39,19 +39,40 @@ I'm **Dinesh S**, a software engineering student who turns AI ideas into working
 
 ## 🚀 Featured Projects
 
-### 01. Divya-Darshan
-**AI-Powered Information & Assistance Platform**
+### 01. Mapel AI
+**AI for Accessible Learning and Examinations**
 
-Makes information easier to reach through intelligent search, multilingual assistance and reliable retrieval.
+🏆 **Awarded at 5 National-Level Hackathons**
 
-`Generative AI` `Intelligent Search` `Information Retrieval`
+Mapel AI brings two solutions together under one project:
 
-### 02. Scribble-Exam
-**AI-Powered Handwriting Recognition & Evaluation**
+#### 🧩 Part 1: Dyslexia Support Tools
+A dedicated set of tools built to support learners with dyslexia and make learning more accessible to them.
 
-Reads handwritten answers with OCR, assists with evaluation, and gives teachers feedback and performance analytics.
+#### ✍️ Part 2: Scribble-Exam
+An AI-powered examination solution that simplifies the assessment of handwritten answers.
 
-`OCR` `Handwriting Recognition` `EdTech`
+- Handwritten answer recognition with OCR
+- AI-assisted answer evaluation
+- Teacher feedback and performance analytics
+- Assessment accuracy measurement
+
+`Accessibility` `OCR` `Handwriting Recognition` `EdTech`
+
+---
+
+### 02. Divya-Darshan
+**One-Stop Solution for Devotees and Temple Management**
+
+Divya-Darshan serves both sides of a temple visit: the devotees who come and the teams who run the temple. It provides web page templates that each temple can heavily customise to suit its own layout and needs.
+
+- 🛕 **Temple web templates** with extensive customisation
+- 🗺️ **Space mapping and design** to plan the temple premises
+- 🚪 **Entry and exit** planning for the movement of devotees
+- 🍛 **Prasadam** and other temple services
+- 🙏 **Devotee support** through intelligent search and multilingual assistance
+
+`Temple Management` `Customisable Templates` `Space Mapping` `Generative AI`
 
 ---
 
@@ -88,12 +109,14 @@ Reads handwritten answers with OCR, assists with evaluation, and gives teachers 
 ## 🌐 Let's Connect
 
 <p align="center">
-  <a href="mailto:dinesh.404e@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-00C2FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/dinesh-s-175326338/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dinesh.404e@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00C2FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/dinesh-s-175326338/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
+
+<p align="center">
+  📧 <a href="mailto:dinesh.404e@gmail.com">dinesh.404e@gmail.com</a>
+  &nbsp;•&nbsp;
+  💼 <a href="https://www.linkedin.com/in/dinesh-s-175326338/">linkedin.com/in/dinesh-s-175326338</a>
 </p>
 
 <p align="center">
