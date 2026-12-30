@@ -76,6 +76,10 @@ Reads handwritten answers with OCR, assists with evaluation, and gives teachers 
 </p>
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dinesh-475&theme=tokyonight" width="90%" alt="Contribution overview"/>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=Dinesh-475&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak"/>
 </p>
 
